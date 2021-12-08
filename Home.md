@@ -7,6 +7,9 @@ The project is split into four main areas
 *   Digest – Creation and verification of digests (data + hash). Plus two handy ToString() and CreateFromString() functions which come in handy if you want to store data in a Cookie.
 *   Bytes – The core of the library. This uses the Rijndael algorithm and works at the byte[] level for most functions.
 
+### Give a Star! :star:
+If you like or are using this project please give it a star. Thanks!
+
 ### Strings
 
 This is a static class with static functions.
